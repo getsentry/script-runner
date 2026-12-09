@@ -1,3 +1,16 @@
+## 1.1.0
+
+### New Features ✨
+
+- (sentry) Tag region events with the region name by @strongs and @ldelvoye with @sentry-junior in [#121](https://github.com/getsentry/script-runner/pull/121)
+
+### Internal Changes 🔧
+
+- (release) Bump craft to 3.9.0 and update config by @BYK with @sentry-junior in [#118](https://github.com/getsentry/script-runner/pull/118)
+- Bump Python to 3.13.18 by @oioki in [#119](https://github.com/getsentry/script-runner/pull/119)
+- Remove disabled changelog-preview workflow by @oioki and @claude in [#117](https://github.com/getsentry/script-runner/pull/117)
+- Bump js-yaml and eslint by @lynnagara in [#116](https://github.com/getsentry/script-runner/pull/116)
+
 ## 1.0.4
 
 ### Bug Fixes 🐛
