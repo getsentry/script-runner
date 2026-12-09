@@ -27,6 +27,10 @@ def create_flask_app(
         sentry_sdk.init(
             dsn=config.sentry_dsn,
         )
+        # Every region reports to the same project, so tag events with the
+        # region that raised them to make per-region failures searchable.
+        if isinstance(config, (RegionConfig, CombinedConfig)):
+            sentry_sdk.get_global_scope().set_tag("region", config.region.name)
 
     app = Flask(__name__)
     app.register_blueprint(base_app_bp)
